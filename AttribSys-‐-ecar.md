@@ -158,4 +158,4 @@ Has no performance effect.
 | ----------- | ---------------------  |
 | Base        | EA::Reflection::Int8   |
 
-Specifies the vehicle rims' spoke count. This field must be set to the inverted count of the vehicle rims' spoke count in order for the tire treads to face forward.
+Specifies the vehicle rims' spoke count. This field must be set to the inverse of the vehicle rims' spoke count in order for the tire treads to face forward.
