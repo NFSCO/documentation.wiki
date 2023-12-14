@@ -1,5 +1,5 @@
 # ecar
-This page documents all base and optional fields in the `ecar` AttribSys class found in the `ATTRIBUTES.BIN` file.
+This page documents all fields in the `ecar` AttribSys class found in the `ATTRIBUTES.BIN` file.
 
 ### BodyDive
 | Layout      | Type          |
