@@ -52,7 +52,7 @@ This field has no effect on the vehicle's performance.
 
 ## CameraInfo_Hood
 | Layout | Type            |
-| ------ | ----------------|
+| ------ | --------------- |
 | Base   | Attrib::RefSpec |
 
 The [camerainfo](https://github.com/NFSCO/documentation/wiki/AttribSys-%E2%80%90-camerainfo) collection to use for the vehicle's hood camera.
