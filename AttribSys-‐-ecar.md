@@ -143,10 +143,11 @@ This field has no effect on the vehicle's performance.
 
 The vehicle's default paint.
 
-![The keys of the 'SLR' string.](https://github.com/NFSCO/documentation/assets/38590351/9acdf66f-c650-4d53-b39a-d575c9a96830)
-
 > [!IMPORTANT]
 This field must be set to the 'bin memory' key of a PresetSkin's `CollectionName` field.
+
+> [!IMPORTANT]
+![The keys of the 'SLR' string.](https://github.com/NFSCO/documentation/assets/38590351/9acdf66f-c650-4d53-b39a-d575c9a96830)
 
 ## TireOffsets
 | Layout | Type                   |
