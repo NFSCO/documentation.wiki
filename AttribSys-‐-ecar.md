@@ -113,6 +113,9 @@ The vehicle's floor reflection offset on the frontend.
 
 The vehicle's ride height.
 
+> [!TIP]
+This value should be set to 0.0.
+
 > [!NOTE]
 This field has no effect on the vehicle's performance.
 
@@ -175,6 +178,9 @@ This field has no effect on the vehicle's performance.
 | Base   | Attrib::Types::Vector2 |
 
 The vehicle's front (X) and rear (Y) wheel scale per body kit.
+
+> [!TIP]
+These values should be set to 1.0.
 
 > [!WARNING]
 Values above 1.0 cause the wheel to render incorrectly.
