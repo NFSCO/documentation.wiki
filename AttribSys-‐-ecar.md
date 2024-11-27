@@ -101,7 +101,7 @@ This field has no effect on the vehicle's performance.
 The vehicle's rear wheel offset per body kit.
 
 > [!NOTE]
-See [KitWheelOffsetFront](https://github.com/NFSCO/documentation/wiki/AttribSys-%E2%80%90-ecar/#KitWheelOffsetFront) for body kit indices.
+See [KitWheelOffsetFront](#KitWheelOffsetFront) for body kit indices.
 
 > [!NOTE]
 This field has no effect on the vehicle's performance.
@@ -192,7 +192,7 @@ Values above 1.0 cause the wheel to render incorrectly.
 ![Y value set to 2.0.](https://github.com/user-attachments/assets/7ee73019-905b-4df3-a122-747be746c29e)
 
 > [!NOTE]
-See [KitWheelOffsetFront](https://github.com/NFSCO/documentation/wiki/AttribSys-%E2%80%90-ecar/#KitWheelOffsetFront) for body kit indices.
+See [KitWheelOffsetFront](#KitWheelOffsetFront) for body kit indices.
 
 > [!NOTE]
 This field has no effect on the vehicle's performance.
