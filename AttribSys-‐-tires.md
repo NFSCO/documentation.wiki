@@ -17,7 +17,7 @@ These values should not change with performance upgrades.
 
 The front and rear wheel grip under abnormal circumstances.
 
-For example, slipping or going over uneven surfaces.
+For example, when slipping or going over uneven surfaces.
 
 > [!TIP]
 These values may increase with performance upgrades.
