@@ -67,13 +67,6 @@ The name of the collection.
 > [!TIP]
 This field can be set to an empty string to reduce memory allocation.
 
-## FXAngularDeviation
-| Layout | Type                  |
-| ------ | --------------------- |
-| Base   | EA::Reflection::Float |
-
-The effect of this field is unknown.
-
 ## KitWheelOffsetFront
 | Layout | Type                  |
 | ------ | --------------------- |
