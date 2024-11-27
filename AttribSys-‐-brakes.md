@@ -5,18 +5,18 @@ This page documents all fields in the `brakes` AttribSys class found in the `ATT
 | ------ | -------- |
 | Base   | AxlePair |
 
-Specifies the front (index 0) and rear (index 1) brake lock strength.
+The front (index 0) and rear (index 1) brake lock strength.
 
 ### BRAKES
 | Layout | Type     |
 | ------ | -------- |
 | Base   | AxlePair |
 
-Specifies the front (index 0) and rear (index 1) brake rotor sizes in millimeters.
+The front (index 0) and rear (index 1) brake rotor sizes in millimeters.
 
 ### EBRAKE
 | Layout | Type                  |
 | ------ | --------------------- |
 | Base   | EA::Reflection::Float |
 
-Specifies the emergency brake's strength.
+The emergency brake's strength.
