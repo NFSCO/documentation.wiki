@@ -1,161 +1,211 @@
-# ecar
 This page documents all fields in the `ecar` AttribSys class found in the `ATTRIBUTES.BIN` file.
 
-### BodyDive
-| Layout      | Type          |
-| ----------- | ------------- |
-| Base        | CarBodyMotion |
+## BodyDive
+| Layout | Type          |
+| ------ | ------------- |
+| Base   | CarBodyMotion |
 
-Specifies the vehicle's visual dive motion frequency and strength.
+The vehicle's dive motion parameters in degrees.
 
-Has no performance effect.
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-### BodyRoll
-| Layout      | Type          |
-| ----------- | ------------- |
-| Base        | CarBodyMotion |
+## BodyRoll
+| Layout | Type          |
+| ------ | ------------- |
+| Base   | CarBodyMotion |
 
-Specifies the vehicle's visual roll motion frequency and strength.
+The vehicle's roll motion parameters in degrees.
 
-Has no performance effect.
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-### BodySquat
-| Layout      | Type          |
-| ----------- | ------------- |
-| Base        | CarBodyMotion |
+## BodySquat
+| Layout | Type          |
+| ------ | ------------- |
+| Base   | CarBodyMotion |
 
-Specifies the vehicle's visual squat motion frequency and strength.
+The vehicle's squat motion parameters in degrees.
 
-Has no performance effect.
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-### CamberFront
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::Float |
+## CamberFront
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::Float |
 
-Specifies the vehicle's front wheel camber.
+The vehicle's front wheel camber.
 
-Has no performance effect.
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-### CamberRear
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::Float |
+## CamberRear
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::Float |
 
-Specifies the vehicle's rear wheel camber.
+The vehicle's rear wheel camber.
 
-Has no performance effect.
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-### CameraInfo_Hood
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | Attrib::RefSpec       |
+## CameraInfo_Hood
+| Layout | Type            |
+| ------ | ----------------|
+| Base   | Attrib::RefSpec |
 
-Specifies the `camerainfo` node used by the vehicle's hood camera.
+The [camerainfo](https://github.com/NFSCO/documentation/wiki/AttribSys-%E2%80%90-camerainfo) collection to use for the vehicle's hood camera.
 
-### CollectionName
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::Text  |
+## CollectionName
+| Layout | Type                 |
+| ------ | -------------------- |
+| Base   | EA::Reflection::Text |
 
 The name of the collection.
 
-ℹ️ This field can safely be set to an empty string.
+> [!TIP]
+This field can be set to an empty string to reduce memory allocation.
 
-### FXAngularDeviation
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::Float |
+## FXAngularDeviation
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::Float |
 
-⚠️ Unknown.
+The effect of this field is unknown.
 
-### KitWheelOffsetFront
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::UInt8 |
+## KitWheelOffsetFront
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::UInt8 |
 
-Specifies the vehicle's front wheel offset per body kit.
+The vehicle's front wheel offset per body kit.
 
-Has no performance effect.
+| Index | Part           |
+| ----- | -------------- |
+| 0     | Stock Body Kit |
+| 1     | Body Kit 1     |
+| 2     | Body Kit 2     |
+| 3     | Body Kit 3     |
+| 4     | Body Kit 4     |
+| 5     | Body Kit 5     |
 
-### KitWheelOffsetRear
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::UInt8 |
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-Specifies the vehicle's rear wheel offset per body kit.
+## KitWheelOffsetRear
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::UInt8 |
 
-Has no performance effect.
+The vehicle's rear wheel offset per body kit.
 
-### ReflectionOffset
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::Float |
+> [!NOTE]
+See [KitWheelOffsetFront](https://github.com/NFSCO/documentation/wiki/AttribSys-%E2%80%90-ecar/#KitWheelOffsetFront) for body kit indices.
 
-Specifies the vehicle's reflection offset on the frontend.
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-### RideHeight
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::Float |
+## ReflectionOffset
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::Float |
 
-Specifies the vehicle's visual ride height. This field is combined with the `RIDE_HEIGHT` field from the vehicle's `chassis` node when in-game.
+The vehicle's floor reflection offset on the frontend.
 
-Has no performance effect.
+## RideHeight
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::Float |
 
-### SkidFX
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::Float |
+The vehicle's ride height.
 
-Specifies the vehicle's front (index 0) and rear (index 1) wheel smoke effect emission strength.
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-### SlipFX
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | EA::Reflection::Float |
+## SkidFX
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::Float |
 
-Specifies the vehicle's front (index 0) and rear (index 1) wheel slip effect emission strength.
+The vehicle's front (index 0) and rear (index 1) wheel smoke effect emission strength.
 
-### StockPresetSkin
-| Layout      | Type                  |
-| ----------- | --------------------- |
-| Base        | type_bStringHash      |
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-Specifies the vehicle's default paint. This field must be set to the 'bin memory' key of a PresetSkin's `CollectionName` field.
+## SlipFX
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::Float |
 
-![](https://github.com/NFSCO/documentation/assets/38590351/9acdf66f-c650-4d53-b39a-d575c9a96830)
+The vehicle's front (index 0) and rear (index 1) wheel slip effect emission strength.
 
-### TireOffsets
-| Layout      | Type                   |
-| ----------- | ---------------------  |
-| Base        | Attrib::Types::Vector4 |
+> [!NOTE]
+This field has no effect on the vehicle's performance.
+
+## StockPresetSkin
+| Layout | Type             |
+| ------ | ---------------- |
+| Base   | type_bStringHash |
+
+The vehicle's default paint.
+
+![The keys of the 'SLR' string.](https://github.com/NFSCO/documentation/assets/38590351/9acdf66f-c650-4d53-b39a-d575c9a96830)
+
+> [!IMPORTANT]
+This field must be set to the 'bin memory' key of a PresetSkin's `CollectionName` field.
+
+## TireOffsets
+| Layout | Type                   |
+| ------ | ---------------------- |
+| Base   | Attrib::Types::Vector4 |
 
 Specifies the vehicle's tire offsets (X, Y, Z) and width (W).
 
-Has no performance effect.
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-### TireSkidWidth
-| Layout      | Type                   |
-| ----------- | ---------------------  |
-| Base        | EA::Reflection::Float  |
+## TireSkidWidth
+| Layout | Type                  |
+| ------ | --------------------- |
+| Base   | EA::Reflection::Float |
 
-:warning: Description pending.
+The width of the vehicle's wheels.
 
-Has no performance effect.
+> [!NOTE]
+This field has no effect on the vehicle's performance.
 
-### TireSkidWidthKitScale
-| Layout      | Type                   |
-| ----------- | ---------------------  |
-| Base        | Attrib::Types::Vector2 |
+## TireSkidWidthKitScale
+| Layout | Type                   |
+| ------ | ---------------------- |
+| Base   | Attrib::Types::Vector2 |
 
-:warning: Description pending.
+The vehicle's front (X) and rear (Y) wheel scale per body kit.
 
-Has no performance effect.
+> [!WARNING]
+Values above 1.0 cause the wheel to render incorrectly.
 
-### WheelSpokeCount
-| Layout      | Type                   |
-| ----------- | ---------------------  |
-| Base        | EA::Reflection::Int8   |
+> [!WARNING]
+![Y value set to 1.0.](https://github.com/user-attachments/assets/364b3170-1804-4d18-89ce-8797668ec340)
 
-Specifies the vehicle rims' spoke count. This field must be set to the inverse of the vehicle rims' spoke count in order for the tire treads to face forward.
+> [!WARNING]
+![Y value set to 2.0.](https://github.com/user-attachments/assets/7ee73019-905b-4df3-a122-747be746c29e)
+
+> [!NOTE]
+See [KitWheelOffsetFront](https://github.com/NFSCO/documentation/wiki/AttribSys-%E2%80%90-ecar/#KitWheelOffsetFront) for body kit indices.
+
+> [!NOTE]
+This field has no effect on the vehicle's performance.
+
+## WheelSpokeCount
+| Layout | Type                 |
+| ------ | -------------------- |
+| Base   | EA::Reflection::Int8 |
+
+The vehicle's stock rim spoke count.
+
+> [!IMPORTANT]
+This field must be set to the inverse value of the vehicle's stock rim spoke count in order for the tire treads to face forward.
+
+> [!NOTE]
+This field has no effect on the vehicle's performance.
