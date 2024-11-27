@@ -15,7 +15,7 @@ The engine braking strength at low (index 0), medium (index 1), and high (index 
 The flywheel's mass in kilograms.
 
 > [!TIP]
-This value should decrease with performance upgrades.
+This value may be decreased with performance upgrades.
 
 ## IDLE
 | Layout | Type                  |
