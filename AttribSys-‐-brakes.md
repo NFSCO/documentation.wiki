@@ -5,7 +5,7 @@ This page documents all fields in the `brakes` AttribSys class found in the `ATT
 | ------ | -------- |
 | Base   | AxlePair |
 
-The front (index 0) and rear (index 1) brake lock strength.
+The front and rear brake lock strength.
 
 > [!TIP]
 These values may be decreased with performance upgrades.
@@ -15,7 +15,7 @@ These values may be decreased with performance upgrades.
 | ------ | -------- |
 | Base   | AxlePair |
 
-The front (index 0) and rear (index 1) brake rotor sizes in millimeters.
+The front and rear brake rotor sizes in millimeters.
 
 > [!TIP]
 These values may be increased with performance upgrades.
