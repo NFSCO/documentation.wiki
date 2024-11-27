@@ -1,8 +1,6 @@
-# Home
-Welcome to NFSCO's documentation wiki.
+Welcome to NFSCO's documentation pages.
 
-:warning: **This wiki is work in progress and may change at any time without notice.**
+The goal of these pages is to document NFSCO and Need for Speed: Carbon's features and capabilities in order to prevent misinformation and guide new and experienced users when creating game modifications.
 
-The goal of this wiki is to document Need for Speed: Carbon in order to prevent misinformation and encourage modding.
-
-Please report any discrepancies in the [Discord server](https://discord.nfsco.club).
+> [!WARNING]
+These pages are a constant work in progress and may change at any time without notice. Please report any discrepancies in the [Discord server](https://discord.nfsco.club).
