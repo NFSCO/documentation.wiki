@@ -1,4 +1,3 @@
-# brakes
 This page documents all fields in the `brakes` AttribSys class found in the `ATTRIBUTES.BIN` file.
 
 ### BRAKE_LOCK
