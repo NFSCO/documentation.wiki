@@ -6,7 +6,7 @@ The goal of these pages is to document NFSCO and Need for Speed: Carbon's featur
 * [ECar](AttribSys---ecar)
 
 ## Vehicle Performance
-* [Brakes](AttribSys---brakes)
+* [Brakes](AttribSys-‐-brakes)
 * [Engine](AttribSys---engine)
 * [Tires](AttribSys---tires)
 
