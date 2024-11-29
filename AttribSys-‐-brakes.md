@@ -1,4 +1,4 @@
-This page documents all fields in the `brakes` AttribSys class found in the `ATTRIBUTES.BIN` file.
+This page documents fields in the `brakes` AttribSys class found in the `ATTRIBUTES.BIN` file.
 
 ## BRAKE_LOCK
 | Layout | Type     |
