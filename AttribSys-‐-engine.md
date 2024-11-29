@@ -1,4 +1,4 @@
-This page documents all fields in the `engine` AttribSys class found in the `ATTRIBUTES.BIN` file.
+This page documents fields in the `engine` AttribSys class found in the `ATTRIBUTES.BIN` file.
 
 ## ENGINE_BRAKING
 | Layout | Type                  |
