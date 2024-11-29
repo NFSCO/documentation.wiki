@@ -1,4 +1,4 @@
-This page documents all fields in the `tires` AttribSys class found in the `ATTRIBUTES.BIN` file.
+This page documents fields in the `tires` AttribSys class found in the `ATTRIBUTES.BIN` file.
 
 ## ASPECT_RATIO
 | Layout | Type     |
