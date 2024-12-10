@@ -2,9 +2,9 @@ Welcome to NFSCO's documentation pages.
 
 The goal of these pages is to document NFSCO and Need for Speed: Carbon's features and capabilities in order to prevent misinformation and guide new and experienced users when creating game modifications.
 
-## Features
-* [Vehicle Damage Parts](Features-‐-Vehicle-Damage-Parts)
-* [Vehicle Pop-Up Headlights](Features-‐-Vehicle-Pop‐Up-Headlights)
+## Vehicle Features
+* [Damage Parts](Features-‐-Vehicle-Damage-Parts)
+* [Pop-Up Headlights](Features-‐-Vehicle-Pop‐Up-Headlights)
 
 ## Vehicle Rendering
 * [ECar](AttribSys-‐-ecar)
