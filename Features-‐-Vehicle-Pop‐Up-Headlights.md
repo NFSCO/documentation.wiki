@@ -1,6 +1,6 @@
 This page documents how to enable pop-up headlights for a vehicle.
 
-> [!NOTE]
+> [!IMPORTANT]
 This is a NFSCO exclusive feature.
 
 # Steps
