@@ -1,6 +1,6 @@
 This page documents how to enable damage parts for a vehicle.
 
-> [!NOTE]
+> [!IMPORTANT]
 This is a NFSCO exclusive feature.
 
 > [!WARNING]
