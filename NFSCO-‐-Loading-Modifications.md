@@ -1,7 +1,7 @@
 This page documents how to load game file modifications on NFSCO.
 
 >[!TIP]
-If you do not have a NFSCO installation yet, see [NFSCO - Installation Guide](NFSCO-‐-Installation-Guide)
+If you do not have a NFSCO installation yet, see [NFSCO - Installation Guide](NFSCO-‐-Installation-Guide).
 
 ## Steps
 1. Prepare your modified game files.
