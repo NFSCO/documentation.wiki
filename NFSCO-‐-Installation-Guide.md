@@ -1,11 +1,21 @@
 This page documents how to perform a fresh installation of NFSCO.
 
->[!IMPORTANT]
-On Linux-based systems, use Proton 8.0-5 to execute NFSCO.
+## Steps on Windows
+1. Download and install DirectX 9 from [here](https://microsoft.com/en-us/download/details.aspx?id=8109).
+2. Download Need for Speed: Carbon version 1.4 from [here](PENDING).
+3. Move the downloaded archive to the directory you would like to install the game to. In this guide, we will be using `C:\Games\Need for Speed Carbon`.
+4. Extract the archive in the directory. The directory structure should be as shown below.
 
-## Steps
-1. Install [DirectX 9](https://microsoft.com/en-us/download/details.aspx?id=8109).
-2. Download Need for Speed: Carbon version 1.4.
-3. Download NFSCO from [NFSMods](https://nfsmods.xyz/mod/187).
-4. Extract the downloaded archive in the game installation directory.
-5. Execute `bootstrapper.exe` to start NFSCO.
+![](https://github.com/user-attachments/assets/183260c3-8e82-419d-8ec7-a281775d85b3)
+
+5. Download NFSCO from [here](https://nfsmods.xyz/mod/187).
+6. Move the downloaded archive to the game installation directory.
+7. Extract the archive in the directory. The directory structure should be as shown below.
+
+![](https://github.com/user-attachments/assets/25580627-23aa-4cd6-b1c2-35843b902dca)
+
+8. Execute `bootstrapper.exe` to play NFSCO.
+
+## Steps On Linux
+1. Install [Proton](https://github.com/ValveSoftware/Proton).
+2. Run `bootstrapper.exe` using Proton version 8.0-5.
