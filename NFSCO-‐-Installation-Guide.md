@@ -5,13 +5,13 @@ For Linux installations, download and install [Proton](https://github.com/ValveS
 
 ## Steps
 1. Download and install [DirectX 9](https://microsoft.com/en-us/download/details.aspx?id=8109).
-2. Download [Need for Speed: Carbon version 1.4](PENDING).
+2. Download [Need for Speed: Carbon version 1.4](https://mega.nz/file/1g8BlQIa#goVhknwqwpiaonReHIj4iV0SZabS9H5BrxZdva-tgUA).
 3. Move the downloaded archive to the directory you would like to install the game to. In this guide, we will be using `C:\Games\Need for Speed Carbon`.
 4. Extract the archive in the directory. The directory structure should be as shown below.
 
 ![](https://github.com/user-attachments/assets/183260c3-8e82-419d-8ec7-a281775d85b3)
 
-5. Download NFSCO from [here](https://nfsmods.xyz/mod/187).
+5. Download [NFSCO](https://nfsmods.xyz/mod/187).
 6. Move the downloaded archive to the game installation directory.
 7. Extract the archive in the directory. The directory structure should be as shown below.
 
