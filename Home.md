@@ -4,7 +4,6 @@ The goal of these pages is to document NFSCO and Need for Speed: Carbon's featur
 
 ## NFSCO
 * [Installation Guide](NFSCO-‐-Installation-Guide)
-* [Update Guide](NFSCO-‐-Update-Guide)
 * [Loading Modifications](NFSCO-‐-Loading-Modifications)
 
 ## Vehicle Features
