@@ -6,6 +6,12 @@ Follow the installation guide [here](NFSCO-‐-Installation-Guide).
 ## My controller isn't working.
 Ensure your controller is plugged in before running the game, as there is no runtime controller detection.
 
+## Can I use an alias from the original game?
+Due to the way the game works, aliases from the original or modified copies of the game will not work on NFSCO. You will need to create a new alias.
+
+## Where are aliases stored?
+On Windows, the aliases directory is `%USERPROFILE%/Saved Games/NFSCO/ALIASES`. You can copy this directory, press Windows + R, paste the directory and select OK to open it.
+
 ## The game froze after a movie finished playing.
 The movie player is known to soft-lock the game. Usually when this is about to happen, the movie will not have any audio.
 
