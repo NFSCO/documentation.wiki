@@ -1,6 +1,9 @@
 This page documents how to perform a fresh installation of NFSCO.
 
 >[!IMPORTANT]
+If you are updating an existing NFSCO installation, start from step 5 of this guide.
+
+>[!IMPORTANT]
 For Linux installations, download and install [Proton](https://github.com/ValveSoftware/Proton), then execute `bootstrapper.exe` using Proton version 8.0-5.
 
 ## Steps
