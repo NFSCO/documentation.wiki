@@ -1,5 +1,8 @@
 This page documents frequently asked questions and common problems with NFSCO and Need for Speed: Carbon.
 
+>[!IMPORTANT]
+If you do not have a NFSCO installation yet, see [NFSCO - Installation Guide](NFSCO-‐-Installation-Guide).
+
 ## How do I install the game?
 Follow the installation guide [here](NFSCO-‐-Installation-Guide).
 
