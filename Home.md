@@ -10,9 +10,9 @@ These pages are a constant work in progress and may change at any time without n
 * [Frequently Asked Questions](NFSCO-‐-Frequently-Asked-Questions)
 * [Loading Modifications](NFSCO-‐-Loading-Modifications)
 
-## Vehicle Features
-* [Damage Parts](Features-‐-Vehicle-Damage-Parts)
-* [Pop-Up Headlights](Features-‐-Vehicle-Pop‐Up-Headlights)
+## Features
+* [Vehicle Damage Parts](Features-‐-Vehicle-Damage-Parts)
+* [Vehicle Pop-Up Headlights](Features-‐-Vehicle-Pop‐Up-Headlights)
 
 ## Vehicle Rendering
 * [ECar](AttribSys-‐-ecar)
