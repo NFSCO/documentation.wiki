@@ -5,7 +5,7 @@ This page documents fields in the `brakes` AttribSys class found in the `ATTRIBU
 | ------ | -------- |
 | Base   | AxlePair |
 
-The front and rear brake lock strength.
+The front and rear brake lock strength. Higher values lock up the brakes faster.
 
 > [!TIP]
 These values may be decreased with performance upgrades.
@@ -15,7 +15,7 @@ These values may be decreased with performance upgrades.
 | ------ | -------- |
 | Base   | AxlePair |
 
-The front and rear brake rotor sizes in millimeters.
+The front and rear brake horsepower. Higher values stop the vehicle faster.
 
 > [!TIP]
 These values may be increased with performance upgrades.
@@ -25,7 +25,7 @@ These values may be increased with performance upgrades.
 | ------ | --------------------- |
 | Base   | EA::Reflection::Float |
 
-The emergency brake's strength.
+The emergency brake's brake horsepower. A higher value stops the vehicle faster.
 
 > [!TIP]
 This value may be increased with performance upgrades.
