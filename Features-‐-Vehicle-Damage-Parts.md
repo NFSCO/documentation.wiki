@@ -1,7 +1,7 @@
 This page documents how to enable damage parts for a vehicle.
 
-> [!IMPORTANT]
-This is a NFSCO exclusive feature.
+>[!IMPORTANT]
+If you do not have a NFSCO installation yet, see [NFSCO - Installation Guide](NFSCO-‐-Installation-Guide).
 
 > [!WARNING]
 Vehicles with this feature enabled must have `DAMAGE0` and `DAMAGE1` parts in their `DBModelParts` collection, otherwise the game may crash.
