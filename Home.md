@@ -14,6 +14,9 @@ These pages are a constant work in progress and may change at any time without n
 * [Vehicle Damage Parts](Features-‐-Vehicle-Damage-Parts)
 * [Vehicle Pop-Up Headlights](Features-‐-Vehicle-Pop‐Up-Headlights)
 
+## Settings
+* [registry.json](Settings-‐-registry.json)
+
 ## Vehicle Rendering
 * [ECar](AttribSys-‐-ecar)
 
