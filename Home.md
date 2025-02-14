@@ -11,7 +11,7 @@ These pages are a constant work in progress and may change at any time without n
 * [Loading Modifications](NFSCO-‐-Loading-Modifications)
 
 ## Change Logs
-* [2727](Change-Logs-‐-2727]
+* [2727](Change-Logs-‐-2727)
 
 ## Features
 * [Vehicle Damage Parts](Features-‐-Vehicle-Damage-Parts)
