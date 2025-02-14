@@ -10,6 +10,9 @@ These pages are a constant work in progress and may change at any time without n
 * [Frequently Asked Questions](NFSCO-‐-Frequently-Asked-Questions)
 * [Loading Modifications](NFSCO-‐-Loading-Modifications)
 
+## Change Logs
+* [2727](Change-Logs-‐-2727]
+
 ## Features
 * [Vehicle Damage Parts](Features-‐-Vehicle-Damage-Parts)
 * [Vehicle Pop-Up Headlights](Features-‐-Vehicle-Pop‐Up-Headlights)
