@@ -361,3 +361,9 @@ Converted from World and Undercover, the Veyron is available as a reward.
 - Tire tuning now has finer settings. Improved drift tuning and slightly nerfed grip tuning.
 - Corrected a vanilla bug with front bias brake tuning.
 - Improved low rpm turbo tuning and fixed high rpm tuning.
+
+## More Tracks
+- Challenge Series exclusive Race Wars added to Quick Race.
+- Track drifts and the test drive circuit are now available in Quick Race.
+- All checkpoints can be played as sprints.
+- World Downtown sprints from Improvement Mod.
