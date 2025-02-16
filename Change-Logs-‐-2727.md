@@ -26,7 +26,7 @@ The originally DLC Corolla is available in the car lot with full support for cus
 Significantly reduced handling, acceleration retained.
 The Punto from Most Wanted returns to Carbon as a default tier 1 car.
 
-***Lexus IS 300**
+***Lexus IS 300***
 Slightly improved handling and significantly increased power. This car is now perfectly decent at everything.
 The IS 300 is available in the car lot with customization as a default tier 1 car.
 
@@ -50,7 +50,7 @@ The slowest car of the game can finally keep up with the best offerings from tie
 Significant power and minor grip increase.
 The Cobalt from Most Wanted returns to Carbon as a tier 1 car.
 
-***Chevrolet Camaro SS**
+***Chevrolet Camaro SS***
 Heavier and much more powerful. The big block in the front makes for tricky handling, but those who tame this beast are well rewarded.
 All the missing weight and power has been returned to this car with less slidy handling.
 
