@@ -36,6 +36,7 @@ Once you are connected to a server, open the chat by pressing T. Enter the `/sea
 Once you have a race ID, use `/race` with the race ID to open a race. For example, `/race tn.2.4`. You are now hosting a race and players can join it using `/join` and the number displayed in the chat. For example, `/join 5` would join race number 5.
 
 Once you are ready to begin, enter the `/start` command and stay on the Main Menu screen.
+Canyon duels, pursuit tags, and pursuit knockouts are currently not supported online.
 
 ## I have another question.
 Join our Discord server [here](https://discord.nfsco.club) and ask away.
