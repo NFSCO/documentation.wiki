@@ -4,7 +4,7 @@ This page documents frequently asked questions and common problems with NFSCO an
 If you do not have a NFSCO installation yet, see [NFSCO - Installation Guide](NFSCO-‐-Installation-Guide).
 
 ## How do I install the game?
-Follow the installation guide [here](NFSCO-‐-Installation-Guide).
+Click [here](NFSCO-‐-Installation-Guide) to read the installation guide.
 
 ## My controller isn't working.
 Ensure your controller is plugged in before running the game, as there is no runtime controller detection.
@@ -15,8 +15,8 @@ Due to the way the game works, aliases from the original or modified copies of t
 ## Where are aliases stored?
 On Windows, the aliases directory is `%USERPROFILE%/Saved Games/NFSCO/ALIASES`. You can copy this directory, press Windows + R, paste the directory and select OK to open it.
 
-## The game froze after a movie finished playing.
-The movie player is known to soft-lock the game. Usually when this is about to happen, the movie will not have any audio.
+## The game froze during a movie.
+The movie player is known to soft-lock the game. Usually when this is about to happen, the movie will not have any audio. You can disable movies by editing the [registry.json](Settings-‐-registry.json) settings file.
 
 ## How do I go online?
 From the Main Menu screen, enter the Online screen, fill in your player name and server address, and select Connect. You can find the addresses of all official servers on the right side of the screen.
