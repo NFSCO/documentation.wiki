@@ -1,4 +1,4 @@
-This guide documents the steps to perform an installation of NFSCO.
+This page documents the steps to perform an installation of NFSCO.
 
 >[!IMPORTANT]
 If you are updating an existing installation, start from step 5 of this guide.
