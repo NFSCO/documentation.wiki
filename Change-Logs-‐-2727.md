@@ -292,18 +292,27 @@ The following changes apply to all vehicles.
 - Corrected the graphical and physical tire section width of all vehicles.
 - Corrected the physical mass, rim size, aspect ratio, track width, and wheel base of all vehicles.
 
+# Police Pursuits
+The following changes apply to police pursuits and police AI.
+
+- Added an additional police unit to all heat levels.
+- Decreased the amount of heat level reduction from customizing a vehicle.
+- Increased the fines for all infraction types.
+- Progressively decreased the amount of cost to state required to dispatch a patrol vehicle.
+- Progressively decreased the amount of time required for back-up requests.
+- Progressively increased the chance for road blocks.
+- Progressively increased the chance for spike strips in road blocks.
+- Progressively increased the duration and tightness of the 'box-in' formation.
+- Progressively increased the police AI reaction time.
+- The front and rear police AI line of sight distance is now constant on all heat levels.
+- The maximum time to enter a hiding spot is now constant on all heat levels.
+- The minimum speed at which the busted meter begins filling is now constant on all heat levels.
+
 # Career Improvements
 - You are no longer required to beat all events to unlock new ones. Now you unlock new events after taking over territories.
 - The unlock order and price of cars and performance parts has been redone from scratch.
 - The difficulty ramp has been adjusted and increases more smoothly over time.
 - Increased cash rewards and bonuses across the board.
-
-# Pursuit Improvements
-- Reduced vehicle variety from 3 to 2 to restore patrols in cooldown.
-- Reduced the amount of cops chasing the player at a time.
-- Remade the difficulty ramping to allow easier escapes at low heat levels.
-- Cops are now aware of their surroundings once again and have reasonable reaction times.
-- Adjusted pursuit tactics and support to make each cop more effective.
 
 # Tuning Changes
 - Torque engine tuning now matches the power output of horsepower tuning.
