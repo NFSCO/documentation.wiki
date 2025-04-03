@@ -6,11 +6,9 @@ This document is a work in progress.
 **The performance of every single car available in the car lot has been updated:**
 - Complete powertrain overhaul (engine, induction, transmission) to normalize the power output of all cars and reduce the acceleration & top speed advantage of manual transmission from ~15% to ~1.5%.
 - The handling characteristics of all cars were fully or partially changed. The exaggerated class differences from vanilla are now gone, instead cars behave as you would expect.
-- Inspiration and data was taken from the real cars where applicable, however performance is not realistic in any way apart from minor details like gear ratios and tire size.
 
 # Original Vehicles
->[!WARNING]
-This document is a work in progress.
+The following changes apply to all original vehicles.
 
 ## Alfa Romeo Brera
 * Increased all-around performance.
@@ -203,8 +201,7 @@ This document is a work in progress.
 * Increased all-around performance.
 
 # New Vehicles
->[!WARNING]
-This document is a work in progress.
+Information about the class and tier of each new vehicle can be found in-game. All new vehicles are lore-friendly and were produced before or in 2006.
 
 ## Acura Integra Type R
 * Base vehicle model converted from Need for Speed: ProStreet.
@@ -235,7 +232,7 @@ This document is a work in progress.
 * Base vehicle model restored from Need for Speed: Carbon.
 
 ## Cadillac Sixteen Concept
-* Base vehicle model converted from Midnight Club 3: Dub Edition.
+* Base vehicle model converted from Project Gotham Racing 4.
 
 ## Callaway Sledgehammer
 * Base vehicle model converted from Project Gotham Racing 3.
@@ -288,6 +285,12 @@ This document is a work in progress.
 
 ## Volkswagen Golf GTI
 * Base vehicle model restored from Need for Speed: Carbon.
+
+# Additional Vehicle Changes
+The following changes apply to all vehicles.
+
+- Corrected the graphical and physical tire section width of all vehicles.
+- Corrected the physical mass, rim size, aspect ratio, track width, and wheel base of all vehicles.
 
 # Career Improvements
 - You are no longer required to beat all events to unlock new ones. Now you unlock new events after taking over territories.
