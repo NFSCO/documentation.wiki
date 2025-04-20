@@ -3,10 +3,6 @@ This page documents everything that NFSCO changes in Need for Speed: Carbon.
 >[!WARNING]
 This document is a work in progress.
 
-**The performance of every single car available in the car lot has been updated:**
-- Complete powertrain overhaul (engine, induction, transmission) to normalize the power output of all cars and reduce the acceleration & top speed advantage of manual transmission from ~15% to ~1.5%.
-- The handling characteristics of all cars were fully or partially changed. The exaggerated class differences from vanilla are now gone, instead cars behave as you would expect.
-
 # Original Vehicles
 The following changes apply to all original vehicles.
 
