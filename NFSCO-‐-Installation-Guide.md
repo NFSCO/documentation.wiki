@@ -11,10 +11,11 @@ If you are updating an existing installation, start from step 5 of this guide.
 
 ![](https://github.com/user-attachments/assets/8f15f8b9-ae1a-4d6c-a0cd-49708cf9e8aa)
 
-5. Download [NFSCO](https://nfsmods.xyz/mod/187).
-6. Move the downloaded archive inside the directory you would like to install NFSCO to.
-7. Extract the archive. The resulting directory structure should look like this.
+5. Temporarily disable your anti-virus software, as NFSCO's executable files may trigger false detections.
+6. Download [NFSCO](https://nfsmods.xyz/mod/187).
+7. Move the downloaded archive inside the directory you would like to install NFSCO to.
+8. Extract the archive. The resulting directory structure should look like this.
 
 ![](https://github.com/user-attachments/assets/35a27297-c697-4ccf-8d78-273f7bc408cb)
 
-8. Execute `bootstrapper.exe` to play NFSCO.
+9. Execute `bootstrapper.exe` to play NFSCO.
