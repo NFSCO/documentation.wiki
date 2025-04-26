@@ -31,6 +31,9 @@ The same way you enter free roam in single player. From the Main Menu screen, en
 Ensure you complete the tutorial before connecting to a server, as collision during online races is disabled.
 
 ## How do I open a race?
+>[!WARNING]
+This system is temporary and will be replaced with a more vanilla-like system in the future.
+
 Once you are connected to a server, open the chat by pressing T. Enter the `/search` command alongside a keyword to find a race ID. For example, `/search Lofty`.
 
 Once you have a race ID, use `/race` with the race ID to open a race. For example, `/race tn.2.4`. You are now hosting a race and players can join it using `/join` and the number displayed in the chat. For example, `/join 5` would join race number 5.
