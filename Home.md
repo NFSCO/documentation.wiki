@@ -7,9 +7,6 @@ Welcome to NFSCO's documentation pages.
 * [Tuning Guide](NFSCO-‐-Tuning-Guide)
 * [Loading Modifications](NFSCO-‐-Loading-Modifications)
 
-## Features
-* [Vehicle Damage Parts](Features-‐-Vehicle-Damage-Parts)
-* [Vehicle Pop-Up Headlights](Features-‐-Vehicle-Pop‐Up-Headlights)
-
 ## Settings
 * [registry.json](Settings-‐-registry.json)
+* [rich_presence.json](Settings-‐-rich_presence.json)
