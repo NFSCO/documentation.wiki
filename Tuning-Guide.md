@@ -1,5 +1,10 @@
 This page documents tuning for all vehicle performance part types.
 
+## Common Misconceptions
+Before we start, here are some popular common misconceptions to avoid.
+
+* Body kits, spoilers, roof scoops, or any other customization in the Aftermarket screen does not affect vehicle performance. Unlike the tuning system in Need for Speed: Most Wanted, neither Need for Speed: Carbon nor NFSCO consider aftermarket customization parts when calculating performance.
+
 ## Engine
 Always tune the engine full horsepower, since it increases power output by 22%. Your only other alternative is full torque if you want to reduce top speed - it also gives 22% additional power.
 
