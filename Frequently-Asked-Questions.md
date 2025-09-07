@@ -33,6 +33,9 @@ To free roam with other players, enter the Career screen from the Main Menu, sel
 ## I can't complete the tutorial, there is no collision.
 Ensure you have completed the Career tutorial offline before entering free roam online.
 
+## How do I unlock...
+All content in the game can be unlocked by playing the game and progressing your alias. Content can be unlocked through Career, Challenge Series, and Reward Cards. To find where specific content unlocks, check in-game.
+
 ## How do I open a race?
 >[!WARNING]
 This system is temporary and will be replaced with a more vanilla-like system in the future.
