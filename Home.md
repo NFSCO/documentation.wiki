@@ -1,1 +1,1 @@
-Welcome to NFSCO's wiki pages. Select a page from the **Pages** section to begin reading.
+Welcome to NFSCO's wiki pages. Select a page from the Pages section to begin reading.
