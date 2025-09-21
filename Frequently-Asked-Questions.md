@@ -3,6 +3,9 @@ This page documents frequently asked questions and common problems with NFSCO an
 >[!IMPORTANT]
 If you do not have a NFSCO installation yet, see [NFSCO - Installation Guide](NFSCO-‐-Installation-Guide).
 
+## Why does the file get detected as malware?
+Some anti-virus vendors may detect NFSCO as malware and there is nothing that can be done about this. You must temporarily turn off your anti-virus and add an exception for your installation directory.
+
 ## How do I install the game?
 Read the installation guide [here](NFSCO-‐-Installation-Guide).
 
