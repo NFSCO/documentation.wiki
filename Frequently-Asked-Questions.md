@@ -12,7 +12,7 @@ Read the installation guide [here](NFSCO-‐-Installation-Guide).
 ## How do I update an existing installation?
 Start from step 5 of the installation guide [here](NFSCO-‐-Installation-Guide).
 
-## My controller isn't working.
+## My controller is not working.
 Ensure your controller is plugged in before running the game, as there is no runtime controller detection.
 
 ## Can I use an alias from the original game?
