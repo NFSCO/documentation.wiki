@@ -1,7 +1,7 @@
 This page documents frequently asked questions and common problems with NFSCO and Need for Speed: Carbon.
 
 >[!IMPORTANT]
-If you do not have a NFSCO installation yet, see [NFSCO - Installation Guide](NFSCO-‐-Installation-Guide).
+If you do not have a NFSCO installation yet, read the installation guide [here](Installation-Guide).
 
 ## Why does the file get detected as malware?
 Some anti-virus vendors may detect NFSCO as malware and there is nothing that can be done about this. You must temporarily turn off your anti-virus and add an exception for your installation directory.
