@@ -7,10 +7,10 @@ If you do not have a NFSCO installation yet, see [NFSCO - Installation Guide](NF
 Some anti-virus vendors may detect NFSCO as malware and there is nothing that can be done about this. You must temporarily turn off your anti-virus and add an exception for your installation directory.
 
 ## How do I install the game?
-Read the installation guide [here](NFSCO-‐-Installation-Guide).
+Read the installation guide [here](Installation-Guide).
 
 ## How do I update an existing installation?
-Start from step 5 of the installation guide [here](NFSCO-‐-Installation-Guide).
+Start from step 5 of the installation guide [here](Installation-Guide).
 
 ## My controller is not working.
 Ensure your controller is plugged in before running the game, as there is no runtime controller detection.
