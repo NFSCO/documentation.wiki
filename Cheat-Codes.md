@@ -1,5 +1,8 @@
 This page documents the available cheat codes in NFSCO. To enter a cheat code, go to the Main Menu and type the cheat code using a keyboard.
 
+>[!IMPORTANT]
+If you do not have a NFSCO installation yet, read the installation guide [here](Installation-Guide).
+
 ## BOOORING
 >[!NOTE]
 To disable this cheat code, you must restart NFSCO.
