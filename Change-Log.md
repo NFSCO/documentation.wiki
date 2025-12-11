@@ -3,6 +3,9 @@ This page documents everything that NFSCO changes in Need for Speed: Carbon.
 >[!WARNING]
 This document is a work in progress.
 
+>[!IMPORTANT]
+If you do not have a NFSCO installation yet, read the installation guide [here](Installation-Guide).
+
 # Original Vehicles
 The following changes apply to all original vehicles.
 
