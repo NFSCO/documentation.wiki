@@ -1,5 +1,8 @@
 This page documents tuning for all vehicle performance part types.
 
+>[!IMPORTANT]
+If you do not have a NFSCO installation yet, read the installation guide [here](Installation-Guide).
+
 ## Common Misconceptions
 Before we start, here are some popular common misconceptions to avoid.
 
