@@ -288,12 +288,38 @@ Information about the class and tier of each new vehicle can be found in-game. A
 # Additional Vehicle Changes
 The following changes apply to all vehicles.
 
-- Corrected the graphical and physical tire section width of all vehicles.
-- Corrected the physical mass, rim size, aspect ratio, track width, and wheel base of all vehicles.
+* Corrected the graphical and physical tire section width of all vehicles.
+* Corrected the physical mass, rim size, aspect ratio, track width, and wheel base of all vehicles.
+
+# Vehicle Tuning
+The following changes apply to vehicle performance part tuning options.
+
+## Engine
+- Torque tuning now matches the power output of horsepower tuning.
+
+## Transmission
+- Increased the strength of acceleration tuning.
+
+## Suspension
+- Fixed an issue where the understeer and oversteer tuning effects would be swapped.
+- Increased the strength of understeer and oversteer tuning.
+
+## Nitrous
+- Fixed an issue where velocity tuning would not reduce nitrous duration.
+
+## Tires
+- Fixed an issue where grip tuning would be applied incorrectly.
+- Increased the tuning slider rows from 1 to 3.
+- Increased the strength of drift tuning.
+
+## Brakes
+- Fixed an issue where front bias tuning would be applied incorrectly.
+
+## Induction
+- Increased the strength of low RPM tuning.
+- Fixed an issue where high RPM tuning would be applied incorrectly.
 
 # Police Pursuits
-The following changes apply to police pursuits and police AI.
-
 - Added an additional police unit to all heat levels.
 - Decreased the amount of heat level reduction from customizing a vehicle.
 - Increased the fines for all infraction types.
@@ -307,23 +333,20 @@ The following changes apply to police pursuits and police AI.
 - The maximum time to enter a hiding spot is now constant on all heat levels.
 - The minimum speed at which the busted meter begins filling is now constant on all heat levels.
 
-# Career Improvements
-- You are no longer required to beat all events to unlock new ones. Now you unlock new events after taking over territories.
-- The unlock order and price of cars and performance parts has been redone from scratch.
-- The difficulty ramp has been adjusted and increases more smoothly over time.
-- Increased cash rewards and bonuses across the board.
+# Career
+- Added over 30 new races to Career.
+- Added wanderer racers to Career. These are lone wolves who do not associate with any crew and drive uniquely customized vehicles.
+- Added unique track colors for all crews on the World Map screen.
+- Changed the unlock order of all vehicles, performance parts, and customization parts.
+- Increased the amount of money in Career.
+- Increased the maximum Career heat level from 5 to 10.
+- Progressively increased the amount of money earned from defensive races, replaying races, and crew challenges.
 
-# Tuning Changes
-- Torque engine tuning now matches the power output of horsepower tuning.
-- Acceleration transmission tuning is more effective.
-- Significantly improved both oversteer and understeer suspension tuning.
-- Corrected nitrous tuning - velocity reduces duration and vice versa.
-- Tire tuning now has finer settings. Improved drift tuning and slightly nerfed grip tuning.
-- Corrected a vanilla bug with front bias brake tuning.
-- Improved low rpm turbo tuning and fixed high rpm tuning.
+# Challenge Series
+- Added new, uniquely customized vehicles to all Challenge Series tracks.
+- Adjusted the difficulty of all Challenge Series events to match the new vehicle performance.
 
-# More Tracks
-- Challenge Series exclusive Race Wars added to Quick Race.
-- Track drifts and the test drive circuit are now available in Quick Race.
-- All checkpoints can be played as sprints.
-- World Downtown sprints from Improvement Mod.
+# Quick Race
+- Added over 100 new tracks to Quick Race.
+- Added all Challenge Series-exclusive tracks to Quick Race.
+- Added all checkpoint-exclusive tracks as sprint tracks to Quick Race.
