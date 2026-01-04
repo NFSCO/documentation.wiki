@@ -1,295 +1,44 @@
 This page documents everything that NFSCO changes in Need for Speed: Carbon.
 
->[!WARNING]
-This document is a work in progress.
-
 >[!IMPORTANT]
 If you do not have a NFSCO installation yet, read the installation guide [here](Installation-Guide).
 
-# Original Vehicles
-The following changes apply to all original vehicles.
-
-## Alfa Romeo Brera
-* Increased all-around performance.
-
-## Aston Martin DB9
-* Increased all-around performance.
-* Removed induction upgrades.
-
-## Audi Le Mans quattro
-* Added performance upgrades.
-* Increased all-around performance.
-
-## BMW M3 GTR E46
-* Increased engine power.
-
-## Chevrolet Camaro Concept
-* Added performance upgrades.
-
-## Chevrolet Camaro RS/SS 396
-* Increased all-around performance.
-
-## Chevrolet Chevelle SS 454
-* Added performance upgrades.
-* Increased all-around performance.
-* Moved to tier 2.
-
-## Chevrolet Corvette Z06
-* Decreased engine power.
-* Increased handling.
-
-## Chrysler 300C HEMI SRT-8
-* Increased all-around performance.
-
-## Dodge Challenger Concept
-* Increased all-around performance.
-
-## Dodge Challenger R/T 383 Magnum
-* Increased all-around performance.
-
-## Dodge Charger R/T
-* Increased all-around performance.
-
-## Dodge Charger SRT-8 LX
-* Increased all-around performance.
-
-## Dodge Viper SRT-10
-* Decreased engine power.
-* Increased handling.
-
-## Ford GT
-* Increased handling.
-
-## Ford Mustang GT
-* Increased all-around performance.
-
-## Ford Shelby GT500
-* Added performance upgrades.
-* Increased all-around performance.
-
-## Infiniti G35
-* Increased all-around performance.
-* Moved to tier 2.
-
-## Jaguar XK X150
-* Increased all-around performance.
-
-## Koenigsegg CCX
-* Added performance upgrades.
-* Increased handling.
-
-## Lamborghini Gallardo Coupé
-* Increased all-around performance.
-
-## Lamborghini Murciélago Coupé
-* Increased all-around performance.
-
-## Lamborghini Murciélago Coupé LP 640
-* Added performance upgrades.
-* Increased all-around performance.
-
-## Lexus IS 300
-* Added performance upgrades.
-* Increased engine power.
-
-## Lotus Elise 111R
-* Decreased engine power.
-* Increased handling.
-
-## Lotus Europa S
-* Added performance upgrades.
-* Increased all-around performance.
-
-## Mazda Mazdaspeed3
-* Increased engine power.
-
-## Mazda RX-7 FD3S
-* Increased handling.
-
-## Mazda RX-8 SE3P
-* Increased all-around performance.
-* Moved to tier 2.
-
-## Mercedes-Benz CLK 500 C209
-* Increased all-around performance.
-
-## Mercedes-Benz SL65 AMG
-* Increased all-around performance.
-
-## Mercedes-Benz SLR McLaren
-* Increased all-around performance.
-
-## Mitsubishi Eclipse 2G
-* Added performance upgrades.
-* Increased engine power.
-
-## Mitsubishi Eclipse GT 4G
-* Decreased all-around performance.
-* Moved to tier 1.
-
-## Mitsubishi Lancer Evolution IX MR
-* No major changes.
-
-## Nissan 240SX S13
-* Decreased all-around performance.
-
-## Nissan 350Z Z33
-* Increased all-around performance.
-
-## Nissan Skyline GT-R R34
-* Decreased handling.
-* Increased engine power.
-
-## Pagani Zonda F
-* Added performance upgrades.
-* Decreased engine power.
-* Increased handling.
-
-## Plymouth HEMI 'Cuda
-* Increased all-around performance.
-
-## Plymouth Road Runner
-* Added performance upgrades.
-* Increased all-around performance.
-
-## Pontiac GTO
-* Added performance upgrades.
-* Increased all-around performance.
-
-## Porsche 911 GT3 RS
-* Added performance upgrades.
-* Increased handling.
-
-## Porsche 911 Turbo 997
-* Increased all-around performance.
-
-## Porsche Carrera GT
-* Decreased engine power.
-* Increased handling.
-* Removed induction upgrades.
-
-## Porsche Cayman S 987
-* Increased engine power.
-
-## Renault Clio V6
-* Increased all-around performance.
-
-## Shelby GT500
-* Increased all-around performance.
-
-## Subaru Impreza WRX STI GDB-F
-* Increased all-around performance.
-
-## Toyota Corolla GT-S AE86
-* Added performance upgrades.
-* Increased all-around performance.
-
-## Toyota MR2 SW20
-* Added performance upgrades.
-* Increased handling.
-
-## Toyota Supra Turbo
-* Decreased handling.
-* Increased engine power.
-
-## Vauxhall Monaro VXR
-* Added performance upgrades.
-* Increased all-around performance.
-
-## Volkswagen Golf R32
-* Increased all-around performance.
+# Global Changes
+- Fixed an issue where loading an alias could crash the game on newer Windows versions.
+- Fixed an issue where the drift camera could not be selected outside of drift races.
+- Fixed an issue where the Controls screen would not show all available controls.
+- Disabled the [Massive Incorporated](https://wikipedia.org/wiki/Massive_Incorporated) advertising code.
 
 # New Vehicles
-Information about the class and tier of each new vehicle can be found in-game. All new vehicles are lore-friendly and were produced before or in 2006.
+The following vehicles have been added to the game. They can be unlocked through Career, Challenge Series, or Reward Cards.
 
-## Acura Integra Type R
-* Base vehicle model converted from Need for Speed: ProStreet.
-* Additional part models converted from Need for Speed: Underground.
-
-## Audi A3 3.2 quattro
-* Base vehicle model converted from Need for Speed: Most Wanted.
-
-## Audi A4 3.2 FSI quattro
-* Base vehicle model restored from Need for Speed: Carbon.
-
-## Audi TT 3.2 quattro
-* Base vehicle model converted from Need for Speed: Most Wanted.
-
-## BMW M3 CSL E46
-* Base vehicle model converted from Need for Speed: World.
-
-## BMW M3 E36
-* Base vehicle model converted from Need for Speed: Shift.
-
-## BMW M3 GTR E46 Strassenversion
-* Base vehicle model converted from Need for Speed: World.
-
-## Bugatti Veyron 16.4
-* Base vehicle model converted from Need for Speed: World.
-
-## Cadillac CTS
-* Base vehicle model restored from Need for Speed: Carbon.
-
-## Cadillac Sixteen Concept
-* Base vehicle model converted from Project Gotham Racing 4.
-
-## Callaway Sledgehammer
-* Base vehicle model converted from Project Gotham Racing 3.
-
-## Chevrolet Cobalt SS
-* Base vehicle model converted from Need for Speed: Most Wanted.
-
-## Chevrolet Corvette C6
-* Base vehicle model converted from Need for Speed: Most Wanted.
-
-## Chevrolet Corvette C6.R
-* Base vehicle model converted from Need for Speed: Most Wanted.
-
-## Chevrolet Corvette Sting Ray 427
-* Base vehicle model converted from Need for Speed: World.
-
-## Ferrari Enzo
-* Base vehicle model scratch-made using a Forza Motorsport 4 model as reference.
-
-## Fiat Grande Punto
-* Base vehicle model converted from Need for Speed: Most Wanted.
-
-## Ford Mustang GT Coupe Concept
-* Base vehicle model converted from Sega GT Online.
-
-## Hummer H1 Alpha
-* Base vehicle model converted from Need for Speed: World.
-
-## Mercedes-Benz CLS 63 AMG
-* Base vehicle model converted from Need for Speed: Undercover.
-* Additional part models converted from Midnight Club 3: Dub Edition.
-
-## Mercedes-Benz SL 500 R230
-* Base vehicle model converted from Need for Speed: Most Wanted.
-
-## Mitsubishi Lancer Evolution VIII
-* Base vehicle model converted from Need for Speed: Most Wanted.
-
-## Porsche 911 Carrera S 997
-* Base vehicle model restored from Need for Speed: Carbon.
-
-## Porsche 911 Turbo
-* Base vehicle model converted from Need for Speed: World.
-
-## Saleen S7 Twin Turbo
-* Base vehicle model converted from Midnight Club: Los Angeles.
-
-## Subaru Impreza WRX STI GDB-D
-* Base vehicle model converted from Need for Speed: Most Wanted.
-
-## Volkswagen Golf GTI
-* Base vehicle model restored from Need for Speed: Carbon.
-
-# Additional Vehicle Changes
-The following changes apply to all vehicles.
-
-* Corrected the graphical and physical tire section width of all vehicles.
-* Corrected the physical mass, rim size, aspect ratio, track width, and wheel base of all vehicles.
+- Acura Integra Type R
+- Audi A3 3.2 quattro
+- Audi A4 3.2 FSI quattro
+- Audi TT 3.2 quattro
+- BMW M3 CSL E46
+- BMW M3 E36
+- Bugatti Veyron 16.4
+- Cadillac CTS
+- Cadillac Sixteen Concept
+- Callaway Sledgehammer
+- Chevrolet Cobalt SS
+- Chevrolet Corvette Sting Ray 427
+- Chevrolet Corvette C6.R
+- Ferrari Enzo
+- Ferrari F430 Berlinetta F1
+- Fiat Grande Punto
+- Ford Mustang GT Coupe Concept
+- Hummer H1 Alpha
+- Mazda MX-5 NC
+- McLaren F1
+- Mercedes-Benz CLS 63 AMG
+- Mercedes-Benz SL 500 R230
+- Porsche 911 GT2 996
+- RE-Amemiya AC987
+- Saleen S7 Twin Turbo
+- Volkswagen Golf GTI
+- Pizza Delivery Car
 
 # Vehicle Tuning
 The following changes apply to vehicle performance part tuning options.
@@ -319,7 +68,44 @@ The following changes apply to vehicle performance part tuning options.
 - Increased the strength of low RPM tuning.
 - Fixed an issue where high RPM tuning would be applied incorrectly.
 
+# AI
+- Fixed an issue where the random number generation code would generate predictable numbers.
+- Fixed an issue where the game would freeze in an infinite loop during racer AI path finding.
+- Fixed an issue where AI racers would drive too slow during races.
+- Fixed an issue where AI racers would still drive their vehicles after being busted.
+- Fixed an issue where AI racers would not use catch-up.
+- Fixed an issue where AI racers would not use shortcuts during races unless the player uses them first.
+- Fixed an issue where AI racers would gain an incorrect amount of drift race points.
+- Fixed an issue where stuck patrolling police AI would be unable to reverse to try and get unstuck.
+
+# Cheats
+- Added new cheat codes for unlocking everything, Career money, and increased difficulty.
+
+# Career
+- The amount of money earned from crew challenges and defense races now scales with the amount of Career bosses defeated.
+- Added over 30 new races to Career.
+- Added wanderer racers to Career. These are lone wolves who do not associate with any crew and drive uniquely customized vehicles.
+- Added unique star colors for all crews on the World Map screen.
+- Changed the unlock order of all vehicles, performance parts, and customization parts.
+- Increased the maximum Career heat level from 5 to 10.
+- Progressively increased the checkpoint time and drift score requirements throughout the Career.
+- Fixed an issue where the game would automatically save during the introduction.
+- Fixed an issue where speed traps would not render during speed trap boss races.
+
+# Challenge Series
+- Added new, uniquely customized vehicles to all Challenge Series tracks.
+- Adjusted the difficulty of all Challenge Series events to match the new vehicle performance.
+
+# Quick Race
+- Added over 100 new tracks to Quick Race.
+- Added all Challenge Series-exclusive tracks to Quick Race.
+- Added all checkpoint-exclusive tracks as sprint tracks to Quick Race.
+- Added a unique territory camouflage texture for Quick Race.
+- Added 200 unique Quick Race AI racer names.
+
 # Police Pursuits
+The following changes apply to all heat levels in Career and Challenge Series.
+
 - Added an additional police unit to all heat levels.
 - Decreased the amount of heat level reduction from customizing a vehicle.
 - Increased the fines for all infraction types.
@@ -333,20 +119,19 @@ The following changes apply to vehicle performance part tuning options.
 - The maximum time to enter a hiding spot is now constant on all heat levels.
 - The minimum speed at which the busted meter begins filling is now constant on all heat levels.
 
-# Career
-- Added over 30 new races to Career.
-- Added wanderer racers to Career. These are lone wolves who do not associate with any crew and drive uniquely customized vehicles.
-- Added unique track colors for all crews on the World Map screen.
-- Changed the unlock order of all vehicles, performance parts, and customization parts.
-- Increased the amount of money in Career.
-- Increased the maximum Career heat level from 5 to 10.
-- Progressively increased the amount of money earned from defensive races, replaying races, and crew challenges.
+# Customization
+- Added the Front Decal customization option to the Aftermarket screen.
+- Added the Rear Decal customization option to the Aftermarket screen.
+- Added the License Plate customization option to the Aftermarket screen. License plates are unlocked automatically throughout the game.
+- Fixed an issue where the Ride Height customization option would apply an extreme amount of camber to the vehicle.
 
-# Challenge Series
-- Added new, uniquely customized vehicles to all Challenge Series tracks.
-- Adjusted the difficulty of all Challenge Series events to match the new vehicle performance.
+# Rendering
+- Implemented Direct3D 9Ex. This can be enabled by appending the `--with-direct3d-9ex` command-line parameter when starting the game.
+- Implemented immersive dark mode for the game window.
+- Fixed an issue where the game would only support 5 resolutions.
+- Fixed an issue where vehicle shadows would render incorrectly if more than 1 vehicle is present in-game.
 
-# Quick Race
-- Added over 100 new tracks to Quick Race.
-- Added all Challenge Series-exclusive tracks to Quick Race.
-- Added all checkpoint-exclusive tracks as sprint tracks to Quick Race.
+# Interface
+- Added new interface textures for all UI elements.
+- Added button textures for Xbox and PlayStation controllers.
+- Added accurate and consistent track previews for all tracks.
