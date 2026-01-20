@@ -1,7 +1,7 @@
 This page documents the available settings in the `registry.json` file inside the NFSCO directory. This file contains all settings that the game normally stores inside the Windows Registry. The settings were relocated to this file for cross-platform compatibility and ease of access.
 
 >[!IMPORTANT]
-If you do not have a NFSCO installation yet, see [NFSCO - Installation Guide](NFSCO-‐-Installation-Guide).
+If you do not have a NFSCO installation yet, read the installation guide [here](Installation-Guide).
 
 ## anti_aliasing
 | Type             | Minimum Value | Maximum Value |
