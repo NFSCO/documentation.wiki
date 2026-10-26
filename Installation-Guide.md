@@ -1,5 +1,8 @@
 This page documents the steps to perform an installation of NFSCO.
 
+>[!CAUTION]
+NFSCO is a modification for the PC version of Need for Speed: Carbon and is only distributed through [NFSMods](https://nfsmods.xyz/mod/187). It is only compatible with Need for Speed: Carbon on Windows and Linux. Any distribution not obtained through [NFSMods](https://nfsmods.xyz/mod/187) is not authorized, endorsed, nor affiliated with the project and should be operated with caution. The administration is not responsible for any property damage incurred by the use of such distributions.
+
 >[!IMPORTANT]
 If you are updating an existing installation, start from step 5 of this guide.
 
