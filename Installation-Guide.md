@@ -8,7 +8,7 @@ If you are updating an existing installation, start from step 5 of this guide.
 
 ## On Windows
 1. Download and install [DirectX 9](https://microsoft.com/en-us/download/details.aspx?id=8109).
-2. Download Need for Speed: Carbon version 1.4 from [MEGA](https://mega.nz/file/1g8BlQIa#goVhknwqwpiaonReHIj4iV0SZabS9H5BrxZdva-tgUA), [MediaFire](https://mediafire.com/file/isd893elm94fnsb/Need+for+Speed+Carbon.zip), or [Google Drive](https://drive.google.com/file/d/1qcVpj2X-2LQWENkDu1IPZMyAVGjUT6KN/view).
+2. Download Need for Speed: Carbon version 1.4 from [MEGA](https://mega.nz/file/1g8BlQIa#goVhknwqwpiaonReHIj4iV0SZabS9H5BrxZdva-tgUA) or [MediaFire](https://mediafire.com/file/isd893elm94fnsb/Need+for+Speed+Carbon.zip).
 3. Move the downloaded archive inside the directory you would like to install NFSCO to. In this guide, we will be using `C:\Games\Need for Speed Carbon`.
 4. Extract the archive. The resulting directory structure should look like this.
 
